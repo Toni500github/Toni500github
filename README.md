@@ -26,10 +26,10 @@ Check out [customfetch](https://github.com/Toni500github/customfetch) btw, would
 <!--START_SECTION:waka-->
 
 ```txt
-Total Time: 1194 hrs 28 mins
+Total Time: 1194 hrs 38 mins
 
-C++                   688 hrs 23 mins ██████████████▒░░░░░░░░░░   57.63 %
-Other                 225 hrs 33 mins ████▓░░░░░░░░░░░░░░░░░░░░   18.88 %
+C++                   688 hrs 23 mins ██████████████▒░░░░░░░░░░   57.62 %
+Other                 225 hrs 44 mins ████▓░░░░░░░░░░░░░░░░░░░░   18.90 %
 ```
 
 <!--END_SECTION:waka-->
